@@ -1,7 +1,7 @@
 import React, { useEffect, useState, useMemo, useCallback } from "react";
 import { useParams } from "react-router-dom";
 import ProductDetailModal from "./ProductDetailModal";
-import LoadingAM from "../assets/3dgifmaker07006.gif";
+import LoadingAM from "../assets/3dgifmaker93408.gif";
 
 export const ProductGridmainSection = () => {
   const { id, main_cat_id } = useParams();

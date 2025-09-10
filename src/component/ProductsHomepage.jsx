@@ -1,5 +1,5 @@
 import React, { useCallback, useEffect, useMemo, useState } from "react";
-import LoadingAM from "../assets/3dgifmaker07006.gif";
+import LoadingAM from "../assets/3dgifmaker93408.gif";
 import { Calendar } from "lucide-react";
 import img1 from "../assets/Cladding – Natural Stone & Tiles WordPress Theme/blog_post_1.webp";
 import img2 from "../assets/Cladding – Natural Stone & Tiles WordPress Theme/blog_post_2.webp";

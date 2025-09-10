@@ -447,7 +447,7 @@ export const BookFreeSiteVisitSection = () => {
           </div>
 
           <p className="text-sm text-bleck/70">
-            By proceeding, you are authorizing Rigve Premium Textures and its
+            By proceeding, you are authorizing Heritage Textures and its
             suggested contractors to get in touch with you through calls, sms,
             or e-mail.
           </p>

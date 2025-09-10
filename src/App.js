@@ -15,7 +15,7 @@ import { BookFreeSiteVisitSection } from "./component/BookFreeSiteVisitSection";
 import { ProfessionalCollections } from "./component/professionalCollectionsSection";
 import ConcreteMattPage from "./component/ConcreteMattPage";
 import { ContactPage } from "./component/contactPage";
-import LoadingAM from "./assets/3dgifmaker07006.gif";
+import LoadingAM from "./assets/3dgifmaker93408.gif";
 import CartPage from "./component/CartPage";
 // import PDFGenerator from "./component/PDFGenerator";
 

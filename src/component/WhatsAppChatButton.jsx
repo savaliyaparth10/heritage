@@ -54,7 +54,7 @@ export const WhatsAppChatButton = () => {
                   <img src={logo} alt="" className="mt-3.5 p-1 " />
                 </div>
                 <div className="flex-row justify-start ">
-                  <h2 className="font-bold"> Rigve Premium Textures</h2>
+                  <h2 className="font-bold"> Heritage Textures</h2>
                   <p className="text-sm ">Customer Support</p>
                 </div>
               </div>

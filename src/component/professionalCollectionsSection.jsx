@@ -1,6 +1,6 @@
 import React, { useEffect, useState } from "react";
 import { useNavigate, useParams } from "react-router-dom";
-import LoadingAM from "../assets/3dgifmaker07006.gif";
+import LoadingAM from "../assets/3dgifmaker93408.gif";
 
 export const ProfessionalCollections = () => {
   const navigate = useNavigate();

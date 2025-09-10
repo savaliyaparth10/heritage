@@ -1,5 +1,5 @@
 import React, { useEffect, useState } from "react";
-import LoadingAM from "../assets/3dgifmaker07006.gif";
+import LoadingAM from "../assets/3dgifmaker93408.gif";
 
 export const ContactPage = () => {
   const [ContactPageData, setContactPageData] = useState([]);
@@ -112,7 +112,7 @@ export const ContactPage = () => {
         <div>
           <h2 className="text-2xl font-bold mb-6 md:flex">Get in touch</h2>
           {/* <p className="text-gray-700 mb-8 md:flex md:justify-start md:text-left">
-            Rigve Premium Textures in limecoat is a natural slaked lime and clay
+            Heritage Textures in limecoat is a natural slaked lime and clay
             base product combined with latest technology…
           </p> */}
 

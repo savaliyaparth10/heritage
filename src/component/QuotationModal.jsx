@@ -867,7 +867,7 @@ const QuotationModal = ({ onClose }) => {
                                           margin: "0 0 12px 0",
                                         }}
                                       >
-                                        RIGVE PREMIUM TEXTURE
+                                        Heritage Textures
                                       </h1>
                                       <div
                                         style={{
@@ -1325,8 +1325,7 @@ const QuotationModal = ({ onClose }) => {
                       bodies permissions and pay for it.
                     </p>
                     <p>
-                      25. RIGVE PREMIUM TEXTURE is just a supplier of the
-                      products.
+                      25. Heritage Textures is just a supplier of the products.
                     </p>
                     <p>
                       26. We as an applicator are responsible for actual
